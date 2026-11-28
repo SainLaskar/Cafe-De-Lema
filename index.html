@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Cafe De Lema — artisanal coffee, brunch and desserts in Kolkata.">
+<title>Cafe De Lema | Kolkata</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cursor"></div>
+<div class="grain"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#home" aria-label="Cafe De Lema home"><span>CAFÉ</span><b>DE LEMA</b></a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  <nav class="links">
+    <a href="#about">Our Story</a><a href="#menu">Menu</a><a href="#experience">Experience</a><a href="#gallery">Gallery</a><a href="#contact">Visit Us</a>
+  </nav>
+  <a class="reserve desktop-reserve" href="#contact">Reserve a Table <span>↗</span></a>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-bg"></div><div class="hero-overlay"></div>
+  <div class="hero-content reveal">
+    <p class="eyebrow">KOLKATA · KEYATALA</p>
+    <h1>A little <em>luxury</em><br>in every sip.</h1>
+    <p class="hero-copy">Slow mornings, beautifully brewed coffee and plates made to linger over.</p>
+    <div class="actions"><a class="btn light" href="#menu">Explore the menu <span>↓</span></a><a class="text-link" href="#about">Discover our story <span>↗</span></a></div>
+  </div>
+  <div class="scroll">SCROLL TO EXPLORE <i></i></div>
+  <div class="hero-card"><small>OPEN TODAY</small><strong>08:00 — 23:00</strong><span>Kitchen closes 22:30</span></div>
+</section>
+
+<section class="intro section" id="about">
+  <div class="section-label">01 / THE STORY</div>
+  <div class="intro-grid">
+    <div class="reveal"><p class="eyebrow">A TABLE FOR SLOW MOMENTS</p><h2>Made for <em>good</em><br>company.</h2></div>
+    <div class="story reveal"><p>Café De Lema is a warm little corner in the heart of Keyatala, Kolkata — where exceptional coffee meets thoughtful food and unhurried conversation.</p><p>Come for the first cup. Stay for the second.</p><a href="#contact" class="under">Find your way to us <span>↗</span></a></div>
+  </div>
+  <div class="stats reveal"><div><b>100%</b><span>Handcrafted</span></div><div><b>08+</b><span>Signature plates</span></div><div><b>∞</b><span>Good conversations</span></div></div>
+</section>
+
+<section class="menu-section section" id="menu">
+  <div class="section-label">02 / THE MENU</div>
+  <div class="menu-head reveal"><div><p class="eyebrow">FROM OUR KITCHEN</p><h2>A menu worth<br><em>coming back for.</em></h2></div><p>Seasonal ingredients, comforting classics and our own little twists — served from morning until late.</p></div>
+  <div class="tabs reveal">
+    <button class="active" data-cat="all">All</button><button data-cat="coffee">Coffee</button><button data-cat="brunch">Brunch</button><button data-cat="dessert">Dessert</button>
+  </div>
+  <div class="menu-grid">
+    <article class="dish reveal" data-cat="coffee"><div class="dish-no">01</div><div><h3>De Lema Signature</h3><p>Espresso, silky milk, house caramel</p></div><strong>₹220</strong></article>
+    <article class="dish reveal" data-cat="coffee"><div class="dish-no">02</div><div><h3>Cold Brew Tonic</h3><p>Slow-steeped coffee, tonic, citrus</p></div><strong>₹260</strong></article>
+    <article class="dish reveal" data-cat="brunch"><div class="dish-no">03</div><div><h3>Avocado Sourdough</h3><p>Avocado, poached egg, chilli oil, herbs</p></div><strong>₹390</strong></article>
+    <article class="dish reveal" data-cat="brunch"><div class="dish-no">04</div><div><h3>French Toast</h3><p>Brioche, vanilla cream, seasonal fruit</p></div><strong>₹360</strong></article>
+    <article class="dish reveal" data-cat="brunch"><div class="dish-no">05</div><div><h3>Lema Breakfast</h3><p>Eggs, sourdough, roasted tomato, greens</p></div><strong>₹420</strong></article>
+    <article class="dish reveal" data-cat="dessert"><div class="dish-no">06</div><div><h3>Basque Cheesecake</h3><p>Burnt top, cream centre, berry compote</p></div><strong>₹290</strong></article>
+    <article class="dish reveal" data-cat="dessert"><div class="dish-no">07</div><div><h3>Chocolate Tart</h3><p>Dark chocolate ganache, sea salt</p></div><strong>₹310</strong></article>
+    <article class="dish reveal" data-cat="coffee"><div class="dish-no">08</div><div><h3>Rose Cappuccino</h3><p>Double espresso, rose, microfoam</p></div><strong>₹240</strong></article>
+  </div>
+  <div class="menu-note">Prices are indicative. Ask our team about today's specials and seasonal availability.</div>
+</section>
+
+<section class="quote section" id="experience">
+  <div class="quote-image"></div><div class="quote-copy reveal"><p class="eyebrow">03 / THE EXPERIENCE</p><blockquote>“The best cafés don't rush you. They give the moment somewhere to land.”</blockquote><span>— CAFÉ DE LEMA</span></div>
+</section>
+
+<section class="gallery section" id="gallery">
+  <div class="section-label">04 / MOMENTS</div>
+  <div class="gallery-head reveal"><h2>Come as you are.<br><em>Stay a while.</em></h2><p>Golden mornings, afternoon catch-ups and late coffee runs.</p></div>
+  <div class="gallery-grid">
+    <div class="g g1"><span>Morning ritual</span></div><div class="g g2"><span>Good things</span></div><div class="g g3"><span>After hours</span></div><div class="g g4"><span>Made with care</span></div>
+  </div>
+</section>
+
+<section class="contact section" id="contact">
+  <div class="section-label">05 / VISIT</div>
+  <div class="contact-grid">
+    <div class="reveal"><p class="eyebrow">YOUR TABLE AWAITS</p><h2>Let's make<br><em>plans.</em></h2><div class="contact-details"><div><span>ADDRESS</span><p>468A Keyatala Road,<br>Kolkata, West Bengal 700029, India</p></div><div><span>PHONE</span><p><a href="tel:18004127567">18004127567</a></p></div><div><span>HOURS</span><p>Mon–Sun · 08:00–23:00</p></div></div></div>
+    <form class="booking reveal" id="bookingForm">
+      <h3>Reserve your table</h3><p>Send us your preferred details. We'll confirm your request.</p>
+      <div class="form-row"><label>Name<input required name="name" placeholder="Your name"></label><label>Guests<select name="guests"><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select></label></div>
+      <div class="form-row"><label>Date<input required type="date" name="date"></label><label>Time<select name="time"><option>10:00</option><option>12:00</option><option>14:00</option><option>17:00</option><option>19:00</option><option>21:00</option></select></label></div>
+      <label>Message<textarea name="message" rows="3" placeholder="Any special request?"></textarea></label>
+      <button class="btn dark" type="submit">Request a reservation <span>↗</span></button>
+      <p class="form-status" id="formStatus"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="footer-top"><a class="logo" href="#home"><span>CAFÉ</span><b>DE LEMA</b></a><div class="social"><a href="#" aria-label="Instagram">Instagram ↗</a><a href="#" aria-label="Facebook">Facebook ↗</a><a href="tel:18004127567">Call us ↗</a></div></div><div class="footer-bottom"><span>© 2026 Café De Lema</span><span>468A Keyatala Road · Kolkata 700029</span><a href="#home">Back to top ↑</a></div></footer>
+
+<div class="toast" id="toast">Reservation request received ✦</div>
+<script src="script.js"></script>
+</body></html>
